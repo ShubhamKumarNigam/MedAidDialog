@@ -9,3 +9,4 @@ Role: Provides the "ground truth" for professional medical inquiry and natural p
 Generation: synthetic-dialogs-generated using Llama 3.3 70B via the Groq API.
 Scale: Capable of generating thousands of unique clinical exchanges (e.g.,1101) to prevent overfitting and cover edge cases.
 Augmentation: Focuses on expanding the variety of symptoms (118 categories) and disease-specific reasoning for the 12 target diseases.
+ 
