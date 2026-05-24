@@ -4,7 +4,7 @@
 
 
   <p align="center">
-  <a href="https://github.com/ShubhamKumarNigam/IndicMedDialog"><b>[🌐 GitHub]</b></a> •
+  <a href="https://github.com/ShubhamKumarNigam/MedAidDialog"><b>[🌐 GitHub]</b></a> •
   <a href="HuggingFace Models/Results Link"><b>[🤗 HF Results]</b></a> •
   <a href="HuggingFace Dataset Link"><b>[🤗 HF Dataset]</b></a>
 </p>
