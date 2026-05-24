@@ -13,7 +13,7 @@
   <a href="https://sites.google.com/view/shubhamkumarnigam">Shubham Kumar Nigam</a>, <a href="https://www.linkedin.com/in/suparnojit/">Suparnojit Sarkar</a>,and <a href="https://www.linkedin.com/in/piyush-patel-751b2a368/">Piyush Patel</a>
 </p>
 <p align="center">
-  <b>[MedAidDialog: A Multilingual Multi-Turn Medical Dialogue Dataset for Accessible Healthcare]</b> <a href="https://www.aclweb.org/aclwiki/BioNLP_Workshop"> <b>(BioNLP@<a href=https://2026.aclweb.org/">ACL2026)</b>
+  <b>[MedAidDialog: A Multilingual Multi-Turn Medical Dialogue Dataset for Accessible Healthcare]</b> <a href="https://www.aclweb.org/aclwiki/BioNLP_Workshop"> <b>(MeLLM@<a href=https://2026.aclweb.org/">ACL2026)</b>
 </p>
 
 Conversational artificial intelligence has the potential to assist users in preliminary medical consultations, particularly in settings where access to healthcare professionals is limited. However, many existing medical dialogue systems operate in a single-turn question--answering paradigm or rely on template-based datasets, limiting conversational realism and multilingual applicability. In this work, we introduce **MedAidDialog**, a multilingual multi-turn medical dialogue dataset designed to simulate realistic physician--patient consultations. The dataset extends the **MDDial** corpus by generating synthetic consultations using large language models and further expands them into a parallel multilingual corpus covering seven languages: English, Hindi, Telugu, Tamil, Bengali, Marathi, and Arabic. 
