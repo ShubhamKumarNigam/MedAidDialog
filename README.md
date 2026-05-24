@@ -1,11 +1,10 @@
 # MedAidDialog: A Multilingual Multi-Turn Medical Dialogue Dataset for Accessible Healthcare (MeLLM@ACL2026)
 
-<img width="827" height="612" alt="Screenshot 2026-05-24 at 6 27 31 PM" src="https://github.com/user-attachments/assets/a7d1522f-ec09-4b43-9ddc-c34f69467532" />
+<img width="827" height="900" alt="Screenshot 2026-05-24 at 6 27 31 PM" src="https://github.com/user-attachments/assets/a7d1522f-ec09-4b43-9ddc-c34f69467532" />
 
 
   <p align="center">
   <a href="https://github.com/ShubhamKumarNigam/IndicMedDialog"><b>[🌐 GitHub]</b></a> •
-  <a href="https://arxiv.org/abs/2605.13292v1"><b>[📄 ArXiv]</b></a> •
   <a href="HuggingFace Models/Results Link"><b>[🤗 HF Results]</b></a> •
   <a href="HuggingFace Dataset Link"><b>[🤗 HF Dataset]</b></a>
 </p>
