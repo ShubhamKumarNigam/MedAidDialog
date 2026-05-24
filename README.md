@@ -1,6 +1,7 @@
 # MedAidDialog: A Multilingual Multi-Turn Medical Dialogue Dataset for Accessible Healthcare (MeLLM@ACL2026)
 
-[Architecture Diagram.drawio (1).pdf](https://github.com/user-attachments/files/28192647/Architecture.Diagram.drawio.1.pdf)
+<img width="827" height="612" alt="Screenshot 2026-05-24 at 6 27 31 PM" src="https://github.com/user-attachments/assets/a7d1522f-ec09-4b43-9ddc-c34f69467532" />
+
 
   <p align="center">
   <a href="https://github.com/ShubhamKumarNigam/IndicMedDialog"><b>[🌐 GitHub]</b></a> •
