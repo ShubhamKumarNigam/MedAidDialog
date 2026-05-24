@@ -22,6 +22,16 @@ Building on this dataset, we develop **MedAidLM**, a conversational medical mode
 
 ---
 
+
+If you have any questions about this work, please email the authors at:
+
+```text
+shubhamkumarnigam@gmail.com, suparnojitsarkar@gmail.com, ppiyush0005@gmail.com
+```
+
+---
+
+
 ## Disclaimer
 
 This system is intended for **research purposes only**.  
