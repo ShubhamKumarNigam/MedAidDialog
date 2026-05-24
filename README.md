@@ -32,6 +32,18 @@ shubhamkumarnigam@gmail.com, suparnojitsarkar@gmail.com, ppiyush0005@gmail.com
 
 ---
 
+## Citation
+
+If you use this work, please cite our paper:
+
+```bibtex
+@article{nigam2026medaiddialog,
+  title={MedAidDialog: A Multilingual Multi-Turn Medical Dialogue Dataset for Accessible Healthcare},
+  author={Nigam, Shubham Kumar and Sarkar, Suparnojit and Patel, Piyush},
+  journal={arXiv preprint arXiv:2603.24132},
+  year={2026}
+}
+```
 
 ## Disclaimer
 
