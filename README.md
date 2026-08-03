@@ -1,7 +1,8 @@
 # MedAidDialog: A Multilingual Multi-Turn Medical Dialogue Dataset for Accessible Healthcare <!--(MeLLM@ACL2026)-->
 
-<img width="1200" height="830" alt="Screenshot 2026-05-24 at 6 27 31 PM" src="https://github.com/user-attachments/assets/a7d1522f-ec09-4b43-9ddc-c34f69467532" />
-
+<p align="center">
+  <img src="assets/flowchart.png" alt="Centered Image" width="800">
+</p>
 <!-- 
   <p align="center">
   <a href="https://github.com/ShubhamKumarNigam/MedAidDialog"><b>[🌐 GitHub]</b></a> •
